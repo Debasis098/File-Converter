@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+@theme{
+    --color-primary: #34d399;
+    --color-background: #0f172a;
+    --color-card-background: #1e293b;
+    --color-font: #d1d5db;
+    --color-border: #4b5563;
+    --color-extra-primary: #059669;
+    --color-another-background: #0f172a;
+
+}
